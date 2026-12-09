@@ -1,0 +1,10 @@
+python-telegram-bot
+httpx
+nest_asyncio
+requests
+curl_cffi
+pycryptodome
+asn1crypto
+zstandard
+colorama
+rich
